@@ -9,6 +9,9 @@ authors:
   orcid: https://orcid.org/0000-0002-4296-9907
 version: 0.2.3
 license: MIT
+doi: 10.5281/zenodo.25634269
+repository-code: https://github.com/Abody2015/curriculum-transcript-sim
+date-released: 2026-12-25
 abstract: Python package for benchmarking estimators of direct course co-enrolment effects. The simulator
   fits an ordinal grade model to aggregate course counts, generates transcripts under prerequisites
   and a credit cap, and reports realised and counterfactual grade points for planted course-pair
