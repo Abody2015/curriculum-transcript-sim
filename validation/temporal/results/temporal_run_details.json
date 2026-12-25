@@ -1,0 +1,16 @@
+{
+  "calibration_courses": 17,
+  "calibration_grades": 1511,
+  "holdout_course_terms": 20,
+  "holdout_grades": 1620,
+  "main_course_terms": 16,
+  "main_grades": 1507,
+  "min_calibration": 30,
+  "min_holdout": 10,
+  "seeds": [
+    241211,
+    241212,
+    241213,
+    241214
+  ]
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curriculum-transcript-sim"
+version = "0.2.3"
+description = "Calibrated transcript simulation with known course co-enrolment effects"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+# Complete the author list and repository URL before the public release.
+authors = [{ name = "Mohmmed Adrees" }]
+keywords = ["learning analytics", "educational data mining", "simulation", "academic advising"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scipy>=1.11"]
+
+[project.optional-dependencies]
+notebook = ["jupyter"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

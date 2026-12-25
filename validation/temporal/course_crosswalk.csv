@@ -1,0 +1,21 @@
+code,course,report_code,term,mode,match_basis,n_graded_used,note
+IS1256,Databases,41011221,2018 Fall,in_person,same title,168,
+IS1256,Databases,41011221,2019 Fall,in_person,same title,224,
+IS1257,Systems Analysis and Design 1,41021315,2019 Spring,in_person,same title,126,
+IS1257,Systems Analysis and Design 1,41021315,2020 Spring,remote,same title,160,grade bands and completing count agree (160); the pass field (100) is inconsistent and unused
+IS1257,Systems Analysis and Design 1,41021315,2021 Spring,remote,same title,219,grade bands sum to 219; sections list 222 completing; 219 used; excluded in sensitivity run
+IS1258,Enterprise Architecture,41021222,2019 Spring,in_person,same title,18,
+IS1261,Data and Information Management,41021221,2020 Fall,remote,same title,85,
+IS1502,Enterprise Resource Planning,41031992,2021 Spring,remote,same title,33,
+IS1510,Digital Innovation and Emerging Technologies,41021324,2019 Spring,in_person,renamed from IS Innovation and New Technologies,12,
+IS1510,Digital Innovation and Emerging Technologies,41021324,2020 Spring,remote,renamed from IS Innovation and New Technologies,18,
+IS1510,Digital Innovation and Emerging Technologies,41021324,2021 Spring,remote,renamed from IS Innovation and New Technologies,35,
+IS1516,IS Project Management,41021311,2018 Fall,in_person,same title,39,
+IS1516,IS Project Management,41021311,2020 Spring,remote,same title,126,
+IS1516,IS Project Management,41021311,2021 Spring,remote,same title,184,
+IS1756,Senior Project 2,41021421,2020 Spring,remote,same title,15,
+IS1764,E-Commerce,41031483,2020 Fall,remote,same title,41,
+IS1765,Database Administration,41031413,2020 Fall,remote,same title; IS1777 in the newer specification,45,
+IS1772,IS Strategy and Management,41021321,2019 Spring,in_person,renamed from IS Strategy Management and Acquisition,17,
+IS1772,IS Strategy and Management,41021321,2020 Spring,remote,renamed from IS Strategy Management and Acquisition,45,
+IS1776,Data Mining,41031991,2020 Spring,remote,same title,10,

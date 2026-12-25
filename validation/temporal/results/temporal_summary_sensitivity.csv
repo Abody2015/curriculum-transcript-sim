@@ -1,0 +1,7 @@
+method,mode,course_terms,grades,mean_abs_gap,mean_signed_gap,excluded
+empirical_2025_26,in_person,6,587,0.442064,-0.240675,IS1257 2021 Spring
+empirical_2025_26,remote,9,701,0.486958,0.472143,IS1257 2021 Spring
+ordinal_grade_model,in_person,6,587,0.439420,-0.241390,IS1257 2021 Spring
+ordinal_grade_model,remote,9,701,0.489661,0.474966,IS1257 2021 Spring
+transcript_simulation,in_person,6,587,0.436642,-0.238319,IS1257 2021 Spring
+transcript_simulation,remote,9,701,0.492304,0.477604,IS1257 2021 Spring

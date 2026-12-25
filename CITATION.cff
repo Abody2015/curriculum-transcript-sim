@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this software, cite the archived version you used.
+title: Curriculum Transcript Sim
+type: software
+authors:
+- family-names: Adrees
+  given-names: Mohmmed
+  affiliation: Al-Baha University
+  orcid: https://orcid.org/0000-0002-4296-9907
+version: 0.2.3
+license: MIT
+abstract: Python package for benchmarking estimators of direct course co-enrolment effects. The simulator
+  fits an ordinal grade model to aggregate course counts, generates transcripts under prerequisites
+  and a credit cap, and reports realised and counterfactual grade points for planted course-pair
+  and load effects. This release includes source code, tests, a fictional six-course benchmark, a
+  Jupyter notebook, a replication script with 500-replication summaries, a temporal validation on
+  Computer Information Systems course reports, and calibration checks on public data from the
+  Federal University of Uberlandia and the University of Illinois.
+keywords:
+- educational data mining
+- academic advising
+- synthetic transcripts
+- simulation benchmark
+- co-enrolment
+references:
+- type: software
+  title: 'Calibrated simulation of course-pair advising: code and aggregated data'
+  authors:
+  - family-names: Adrees
+    given-names: Mohmmed
+    affiliation: Al-Baha University
+  version: v1
+  doi: 10.5281/zenodo.24561261

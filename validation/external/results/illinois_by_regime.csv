@@ -1,0 +1,7 @@
+method,regime,cells,grades,mean_abs_gap,mean_signed_gap,median_wasserstein,sampling_abs_gap,share_beyond_sampling
+calibration_frequencies,in_person_after,313,91160,0.225908,0.090592,0.205217,0.049003,0.674121
+calibration_frequencies,in_person_before,294,67058,0.231477,-0.158695,0.206130,0.052648,0.632653
+calibration_frequencies,pandemic,92,25328,0.192872,0.096902,0.186570,0.049808,0.608696
+ordinal_grade_model,in_person_after,313,91160,0.225451,0.089341,0.203085,0.049003,0.680511
+ordinal_grade_model,in_person_before,294,67058,0.233006,-0.159190,0.210493,0.052648,0.639456
+ordinal_grade_model,pandemic,92,25328,0.191973,0.096473,0.186922,0.049808,0.608696

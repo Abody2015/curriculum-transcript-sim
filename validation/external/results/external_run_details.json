@@ -1,0 +1,23 @@
+{
+  "seed": 20261221,
+  "noise_draws": 2000,
+  "illinois_sha256": "7e00a38b6c05c3989342a6580f95965f903e753c66687d5b7d3ed0764080f855",
+  "facom": {
+    "attempts": 18740,
+    "students": 1653,
+    "courses": 20,
+    "split_courses": 20,
+    "drift_calibration_courses": 20,
+    "drift_course_years": 120,
+    "absence_sensitivity": {
+      "attempts": 23328,
+      "students": 1653,
+      "split": "fixed from main run"
+    }
+  },
+  "illinois": {
+    "calibration_courses": 42,
+    "calibration_grades": 17587,
+    "holdout_course_terms": 919
+  }
+}

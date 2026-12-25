@@ -1,0 +1,61 @@
+code,course,term,mode,match_basis,method,n_holdout,n_calibration,observed_mean,predicted_mean,signed_gap,abs_gap,wasserstein,observed_share_A_or_Ap,predicted_share_A_or_Ap,sampling_abs_gap,gap_exceeds_sampling_95,main
+IS1256,Databases,2018 Fall,in_person,same title,transcript_simulation,168,323,3.467262,3.747121,-0.279859,0.279859,0.279859,0.184524,0.209105,0.056292,True,True
+IS1256,Databases,2018 Fall,in_person,same title,ordinal_grade_model,168,323,3.467262,3.745917,-0.278656,0.278656,0.278656,0.184524,0.205831,0.056292,True,True
+IS1256,Databases,2018 Fall,in_person,same title,empirical_2025_26,168,323,3.467262,3.739938,-0.272676,0.272676,0.272676,0.184524,0.198142,0.056292,True,True
+IS1256,Databases,2019 Fall,in_person,same title,transcript_simulation,224,323,3.354911,3.747121,-0.392210,0.392210,0.392210,0.187500,0.209105,0.047526,True,True
+IS1256,Databases,2019 Fall,in_person,same title,ordinal_grade_model,224,323,3.354911,3.745917,-0.391007,0.391007,0.391007,0.187500,0.205831,0.047526,True,True
+IS1256,Databases,2019 Fall,in_person,same title,empirical_2025_26,224,323,3.354911,3.739938,-0.385027,0.385027,0.385027,0.187500,0.198142,0.047526,True,True
+IS1257,Systems Analysis and Design 1,2019 Spring,in_person,same title,transcript_simulation,126,99,3.033730,4.046848,-1.013118,1.013118,1.013118,0.158730,0.264471,0.056512,True,True
+IS1257,Systems Analysis and Design 1,2019 Spring,in_person,same title,ordinal_grade_model,126,99,3.033730,4.044486,-1.010756,1.010756,1.010756,0.158730,0.270944,0.056512,True,True
+IS1257,Systems Analysis and Design 1,2019 Spring,in_person,same title,empirical_2025_26,126,99,3.033730,4.068182,-1.034452,1.034452,1.034452,0.158730,0.292929,0.056512,True,True
+IS1257,Systems Analysis and Design 1,2020 Spring,remote,same title,transcript_simulation,160,99,4.535937,4.046848,0.489089,0.489089,0.489089,0.575000,0.264471,0.049208,True,True
+IS1257,Systems Analysis and Design 1,2020 Spring,remote,same title,ordinal_grade_model,160,99,4.535937,4.044486,0.491451,0.491451,0.491451,0.575000,0.270944,0.049208,True,True
+IS1257,Systems Analysis and Design 1,2020 Spring,remote,same title,empirical_2025_26,160,99,4.535937,4.068182,0.467756,0.467756,0.467756,0.575000,0.292929,0.049208,True,True
+IS1257,Systems Analysis and Design 1,2021 Spring,remote,same title,transcript_simulation,219,99,4.334475,4.046848,0.287626,0.287626,0.302445,0.502283,0.264471,0.041060,True,True
+IS1257,Systems Analysis and Design 1,2021 Spring,remote,same title,ordinal_grade_model,219,99,4.334475,4.044486,0.289989,0.289989,0.305035,0.502283,0.270944,0.041060,True,True
+IS1257,Systems Analysis and Design 1,2021 Spring,remote,same title,empirical_2025_26,219,99,4.334475,4.068182,0.266293,0.266293,0.266293,0.502283,0.292929,0.041060,True,True
+IS1258,Enterprise Architecture,2019 Spring,in_person,same title,transcript_simulation,18,120,3.625000,3.725409,-0.100409,0.100409,0.272277,0.277778,0.167464,0.161806,False,True
+IS1258,Enterprise Architecture,2019 Spring,in_person,same title,ordinal_grade_model,18,120,3.625000,3.729916,-0.104916,0.104916,0.271089,0.277778,0.172154,0.161806,False,True
+IS1258,Enterprise Architecture,2019 Spring,in_person,same title,empirical_2025_26,18,120,3.625000,3.725000,-0.100000,0.100000,0.288889,0.277778,0.208333,0.161806,False,True
+IS1261,Data and Information Management,2020 Fall,remote,same title,transcript_simulation,85,118,3.532353,3.381568,0.150784,0.150784,0.153855,0.235294,0.194048,0.097162,False,True
+IS1261,Data and Information Management,2020 Fall,remote,same title,ordinal_grade_model,85,118,3.532353,3.359509,0.172844,0.172844,0.180856,0.235294,0.178641,0.097162,False,True
+IS1261,Data and Information Management,2020 Fall,remote,same title,empirical_2025_26,85,118,3.532353,3.345339,0.187014,0.187014,0.203863,0.235294,0.177966,0.097162,False,True
+IS1502,Enterprise Resource Planning,2021 Spring,remote,same title,transcript_simulation,33,62,4.568182,4.221474,0.346708,0.346708,0.346708,0.515152,0.276714,0.081811,True,True
+IS1502,Enterprise Resource Planning,2021 Spring,remote,same title,ordinal_grade_model,33,62,4.568182,4.228387,0.339794,0.339794,0.339794,0.515152,0.281919,0.081811,True,True
+IS1502,Enterprise Resource Planning,2021 Spring,remote,same title,empirical_2025_26,33,62,4.568182,4.237903,0.330279,0.330279,0.330279,0.515152,0.290323,0.081811,True,True
+IS1510,Digital Innovation and Emerging Technologies,2019 Spring,in_person,renamed from IS Innovation and New Technologies,transcript_simulation,12,88,4.604167,4.009199,0.594968,0.594968,0.594968,0.416667,0.218017,0.158135,True,True
+IS1510,Digital Innovation and Emerging Technologies,2019 Spring,in_person,renamed from IS Innovation and New Technologies,ordinal_grade_model,12,88,4.604167,4.010075,0.594092,0.594092,0.594092,0.416667,0.222095,0.158135,True,True
+IS1510,Digital Innovation and Emerging Technologies,2019 Spring,in_person,renamed from IS Innovation and New Technologies,empirical_2025_26,12,88,4.604167,4.000000,0.604167,0.604167,0.604167,0.416667,0.215909,0.158135,True,True
+IS1510,Digital Innovation and Emerging Technologies,2020 Spring,remote,renamed from IS Innovation and New Technologies,transcript_simulation,18,88,4.472222,4.009199,0.463024,0.463024,0.472236,0.666667,0.218017,0.130778,True,True
+IS1510,Digital Innovation and Emerging Technologies,2020 Spring,remote,renamed from IS Innovation and New Technologies,ordinal_grade_model,18,88,4.472222,4.010075,0.462147,0.462147,0.468756,0.666667,0.222095,0.130778,True,True
+IS1510,Digital Innovation and Emerging Technologies,2020 Spring,remote,renamed from IS Innovation and New Technologies,empirical_2025_26,18,88,4.472222,4.000000,0.472222,0.472222,0.493687,0.666667,0.215909,0.130778,True,True
+IS1510,Digital Innovation and Emerging Technologies,2021 Spring,remote,renamed from IS Innovation and New Technologies,transcript_simulation,35,88,4.600000,4.009199,0.590801,0.590801,0.608574,0.714286,0.218017,0.093925,True,True
+IS1510,Digital Innovation and Emerging Technologies,2021 Spring,remote,renamed from IS Innovation and New Technologies,ordinal_grade_model,35,88,4.600000,4.010075,0.589925,0.589925,0.607121,0.714286,0.222095,0.093925,True,True
+IS1510,Digital Innovation and Emerging Technologies,2021 Spring,remote,renamed from IS Innovation and New Technologies,empirical_2025_26,35,88,4.600000,4.000000,0.600000,0.600000,0.628571,0.714286,0.215909,0.093925,True,True
+IS1516,IS Project Management,2018 Fall,in_person,same title,transcript_simulation,39,111,3.237179,3.476466,-0.239286,0.239286,0.389684,0.128205,0.253751,0.148683,False,True
+IS1516,IS Project Management,2018 Fall,in_person,same title,ordinal_grade_model,39,111,3.237179,3.494274,-0.257095,0.257095,0.375354,0.128205,0.243346,0.148683,False,True
+IS1516,IS Project Management,2018 Fall,in_person,same title,empirical_2025_26,39,111,3.237179,3.493243,-0.256064,0.256064,0.400208,0.128205,0.252252,0.148683,False,True
+IS1516,IS Project Management,2020 Spring,remote,same title,transcript_simulation,126,111,4.269841,3.476466,0.793376,0.793376,0.793376,0.460317,0.253751,0.082862,True,True
+IS1516,IS Project Management,2020 Spring,remote,same title,ordinal_grade_model,126,111,4.269841,3.494274,0.775567,0.775567,0.775567,0.460317,0.243346,0.082862,True,True
+IS1516,IS Project Management,2020 Spring,remote,same title,empirical_2025_26,126,111,4.269841,3.493243,0.776598,0.776598,0.776598,0.460317,0.252252,0.082862,True,True
+IS1516,IS Project Management,2021 Spring,remote,same title,transcript_simulation,184,111,4.547554,3.476466,1.071089,1.071089,1.071089,0.690217,0.253751,0.068348,True,True
+IS1516,IS Project Management,2021 Spring,remote,same title,ordinal_grade_model,184,111,4.547554,3.494274,1.053280,1.053280,1.053280,0.690217,0.243346,0.068348,True,True
+IS1516,IS Project Management,2021 Spring,remote,same title,empirical_2025_26,184,111,4.547554,3.493243,1.054311,1.054311,1.054311,0.690217,0.252252,0.068348,True,True
+IS1756,Senior Project 2,2020 Spring,remote,same title,transcript_simulation,15,90,4.883333,4.949482,-0.066149,0.066149,0.079750,0.866667,0.960646,0.029650,False,True
+IS1756,Senior Project 2,2020 Spring,remote,same title,ordinal_grade_model,15,90,4.883333,4.949463,-0.066129,0.066129,0.080306,0.866667,0.960505,0.029650,False,True
+IS1756,Senior Project 2,2020 Spring,remote,same title,empirical_2025_26,15,90,4.883333,4.950000,-0.066667,0.066667,0.077778,0.866667,0.955556,0.029650,False,True
+IS1764,E-Commerce,2020 Fall,remote,same title,transcript_simulation,41,17,4.073171,4.940035,-0.866864,0.866864,0.866864,0.414634,1.000000,0.013216,True,False
+IS1764,E-Commerce,2020 Fall,remote,same title,ordinal_grade_model,41,17,4.073171,4.941172,-0.868001,0.868001,0.868001,0.414634,0.999995,0.013216,True,False
+IS1764,E-Commerce,2020 Fall,remote,same title,empirical_2025_26,41,17,4.073171,4.941176,-0.868006,0.868006,0.868006,0.414634,1.000000,0.013216,True,False
+IS1765,Database Administration,2020 Fall,remote,same title; IS1777 in the newer specification,transcript_simulation,45,105,4.211111,3.751395,0.459716,0.459716,0.459716,0.333333,0.238521,0.115550,True,True
+IS1765,Database Administration,2020 Fall,remote,same title; IS1777 in the newer specification,ordinal_grade_model,45,105,4.211111,3.755295,0.455816,0.455816,0.455816,0.333333,0.237855,0.115550,True,True
+IS1765,Database Administration,2020 Fall,remote,same title; IS1777 in the newer specification,empirical_2025_26,45,105,4.211111,3.783333,0.427778,0.427778,0.427778,0.333333,0.209524,0.115550,True,True
+IS1772,IS Strategy and Management,2019 Spring,in_person,renamed from IS Strategy Management and Acquisition,transcript_simulation,17,14,4.235294,2.984746,1.250548,1.250548,1.250548,0.470588,0.030751,0.162316,True,False
+IS1772,IS Strategy and Management,2019 Spring,in_person,renamed from IS Strategy Management and Acquisition,ordinal_grade_model,17,14,4.235294,2.997129,1.238165,1.238165,1.238165,0.470588,0.027888,0.162316,True,False
+IS1772,IS Strategy and Management,2019 Spring,in_person,renamed from IS Strategy Management and Acquisition,empirical_2025_26,17,14,4.235294,2.982143,1.253151,1.253151,1.253151,0.470588,0.071429,0.162316,True,False
+IS1772,IS Strategy and Management,2020 Spring,remote,renamed from IS Strategy Management and Acquisition,transcript_simulation,45,14,4.855556,2.984746,1.870810,1.870810,1.870810,0.933333,0.030751,0.100661,True,False
+IS1772,IS Strategy and Management,2020 Spring,remote,renamed from IS Strategy Management and Acquisition,ordinal_grade_model,45,14,4.855556,2.997129,1.858427,1.858427,1.858427,0.933333,0.027888,0.100661,True,False
+IS1772,IS Strategy and Management,2020 Spring,remote,renamed from IS Strategy Management and Acquisition,empirical_2025_26,45,14,4.855556,2.982143,1.873413,1.873413,1.873413,0.933333,0.071429,0.100661,True,False
+IS1776,Data Mining,2020 Spring,remote,same title,transcript_simulation,10,13,4.800000,3.695736,1.104264,1.104264,1.104264,0.800000,0.089482,0.194061,True,False
+IS1776,Data Mining,2020 Spring,remote,same title,ordinal_grade_model,10,13,4.800000,3.697536,1.102464,1.102464,1.102464,0.800000,0.092461,0.194061,True,False
+IS1776,Data Mining,2020 Spring,remote,same title,empirical_2025_26,10,13,4.800000,3.711538,1.088462,1.088462,1.088462,0.800000,0.076923,0.194061,True,False

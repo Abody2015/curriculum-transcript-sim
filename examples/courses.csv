@@ -1,0 +1,7 @@
+code,level,credits,prereqs,domain,title
+COMP101,1,3,,technical,Computing Methods
+MATH101,1,3,,technical,Quantitative Methods
+DES101,1,3,,general,Design Studio
+DATA201,2,4,COMP101;MATH101,technical,Data Modelling
+ETH201,2,3,DES101,managerial,Professional Practice
+PROJ301,3,5,DATA201;ETH201,general,Capstone

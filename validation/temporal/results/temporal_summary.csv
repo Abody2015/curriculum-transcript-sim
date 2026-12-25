@@ -1,0 +1,7 @@
+method,mode,course_terms,courses,grades,mean_abs_gap,mean_signed_gap,median_wasserstein,sampling_abs_gap,share_beyond_sampling
+empirical_2025_26,in_person,6,5,587,0.442064,-0.240675,0.392618,0.104826,0.666667
+empirical_2025_26,remote,10,7,920,0.464892,0.451558,0.447767,0.079035,0.800000
+ordinal_grade_model,in_person,6,5,587,0.439420,-0.241390,0.383180,0.104826,0.666667
+ordinal_grade_model,remote,10,7,920,0.469694,0.456468,0.462286,0.079035,0.800000
+transcript_simulation,in_person,6,5,587,0.436642,-0.238319,0.390947,0.104826,0.666667
+transcript_simulation,remote,10,7,920,0.471836,0.458606,0.465976,0.079035,0.800000

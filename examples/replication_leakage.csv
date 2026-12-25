@@ -1,0 +1,13 @@
+scenario,estimator,direct_pairs,direct_contribution,direct_se,total_pairs,total_contribution,total_se
+plan_cap6,unadjusted,500,0.3074,0.0002,500,0.3300,0.0013
+plan_cap6,adjusted,500,0.4034,0.0005,500,0.4489,0.0013
+plan_cap6,coenrolment,500,-0.0155,0.0002,500,0.0322,0.0015
+plan_cap9,unadjusted,500,-0.2227,0.0004,500,-0.2418,0.0008
+plan_cap9,adjusted,500,0.1706,0.0008,500,0.1735,0.0014
+plan_cap9,coenrolment,500,-0.0060,0.0006,500,0.0063,0.0008
+random_cap6,unadjusted,500,0.1621,0.0003,500,0.1426,0.0008
+random_cap6,adjusted,500,0.2037,0.0003,500,0.2166,0.0007
+random_cap6,coenrolment,500,0.0075,0.0001,500,0.0095,0.0010
+random_cap9,unadjusted,500,-0.2225,0.0004,500,-0.2414,0.0008
+random_cap9,adjusted,500,0.1717,0.0008,500,0.1714,0.0014
+random_cap9,coenrolment,500,-0.0056,0.0005,500,0.0067,0.0008

@@ -1,0 +1,5 @@
+check,method,cells,grades,mean_abs_gap,mean_signed_gap,median_wasserstein,sampling_abs_gap,share_beyond_sampling
+drift_2009_13_to_later_years,calibration_frequencies,120,11058,0.770899,-0.307486,0.709540,0.187384,0.608333
+drift_2009_13_to_later_years,ordinal_grade_model,120,11058,0.774520,-0.306833,0.693619,0.187384,0.616667
+held_out_students,calibration_frequencies,20,9390,0.138973,0.025371,0.128401,0.089071,0.200000
+held_out_students,ordinal_grade_model,20,9390,0.137689,0.026862,0.155665,0.089071,0.250000
